@@ -7,7 +7,6 @@ SCADA & MEP engineer building evidence-first CAD/BIM tools and AI-assisted workf
 | 專案 | 說明 |
 |---|---|
 | [Engineering_Route_Inspector](https://github.com/rita112025-cpu/Engineering_Route_Inspector) | 本機檢查 DXF 管線路徑是否符合規範規則 |
-| [dwg_batch_tool](https://github.com/rita112025-cpu/dwg_batch_tool) | DWG/DXF 批次分析，含真實圖面 regression 測試；v1.6.0 加入 BOQ PDF 逐列解析（真實 BOQ 未驗證；Production Approval：NOT APPROVED） |
 | [mep-boq-toolkit](https://github.com/rita112025-cpu/mep-boq-toolkit) | 機電標單清整、預算覆核與 SAP 對帳 |
 
 ### 📑 Evidence-first 文件處理
